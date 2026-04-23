@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "AniLibrary Mobile",
+    "slug": "anilibrary-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.anilibrary.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.anilibrary.mobile"
+    }
+  }
+}
